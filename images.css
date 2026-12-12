@@ -1,0 +1,22 @@
+/* Rasmlar: nth-child tartibi config.js dagi menyu tartibiga mos. O‘z rasmingiz uchun url ni almashtiring. */
+.hero{background-image:linear-gradient(90deg,#151515ee,#15151533),url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20Wings%20%288779045398%29.jpg?width=1600")}
+.menu-grid .card:nth-child(1) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20wings.jpg?width=800")}
+.menu-grid .card:nth-child(2) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Anchor%20Bar%20Buffalo%20Wings%201of7%20%288735166051%29.jpg?width=800")}
+.menu-grid .card:nth-child(3) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20Wings%20in%20Coca%20Cola%20Sauce.jpg?width=800")}
+.menu-grid .card:nth-child(4) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20Wings%20TgAru.jpg?width=800")}
+.menu-grid .card:nth-child(5) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20Wild%20Wings%20Parmesan%20Garlic%20Boneless%20Wings%20%2816083476037%29.jpg?width=800")}
+.menu-grid .card:nth-child(6) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Homemade%20buffalo%20wings.jpg?width=800")}
+.menu-grid .card:nth-child(7) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Duffs%20chicken%20wings.jpg?width=800")}
+.menu-grid .card:nth-child(8) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/PH%20Buffalo%20Wings.jpg?width=800")}
+.menu-grid .card:nth-child(9) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20Wings%20%286676460575%29.jpg?width=800")}
+.menu-grid .card:nth-child(10) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/An%20order%20of%20buffalo%20wings%20from%20Packy%27s%20Sports%20Grill%20in%20Boca%20Raton%2C%20Florida.jpg?width=800")}
+.promo-grid .card:nth-child(1) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20Wings%20in%20Coca%20Cola%20Sauce.jpg?width=800")}
+.promo-grid .card:nth-child(2) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/PH%20Buffalo%20Wings.jpg?width=800")}
+.promo-grid .card:nth-child(3) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Anchor%20Bar%20Buffalo%20Wings%201of7%20%288735166051%29.jpg?width=800")}
+.promo-grid .card:nth-child(4) .pic{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/An%20order%20of%20buffalo%20wings%20from%20Packy%27s%20Sports%20Grill%20in%20Boca%20Raton%2C%20Florida.jpg?width=800")}
+.gallery button:nth-child(1){background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Anchor%20Bar%20Buffalo%20Wings%205of7%20%288735166025%29.jpg?width=800")}
+.gallery button:nth-child(2){background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20wings-01.jpg?width=800")}
+.gallery button:nth-child(3){background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%27s%20Wings%20N%27%20Things%20PhilippinesA.jpg?width=800")}
+.gallery button:nth-child(4){background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo%20Wild%20Wings%20%E2%80%93%20Arden%2C%20North%20Carolina.jpg?width=800")}
+.gallery button:nth-child(5){background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Anchor%20Bar%20Buffalo%20Wings%207of7%20%288735165951%29.jpg?width=800")}
+.pic,.gallery button{background-size:cover;background-position:center;background-color:#43291D}
